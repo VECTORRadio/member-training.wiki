@@ -4,7 +4,7 @@ We imagine a VECTOR that teaches people the expectations and skills they need fo
 
 VECTOR (Vancouver Emergency Community Telecommunications Organization) - http://vectorradio.ca
 
-[[Meetings]]
-[[Notes]]
-[[Questions and Answers]]
+* [[Meetings]]
+* [[Notes]]
+* [[Questions and Answers]]
 
